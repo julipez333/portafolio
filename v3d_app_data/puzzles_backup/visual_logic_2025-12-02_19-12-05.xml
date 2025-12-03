@@ -1,0 +1,350 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="20" scrolly="0" scale="0.9"></tab>
+  <tab name="New Tab" type="CommonTab" active="true" scrollx="20.000000000000227" scrolly="19.999999999999886" scale="0.9">
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="Qax}x#M%Mxe)IfZI~~3B" inline="false" x="10" y="30">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="+{EfE#jg{ZFa7jl^YWyd">
+          <field name="FIELDNAME">Suzanne</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="tweenCameraExt" id="u1nX#!y_/Z47(g1*1B6q">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+          <field name="MOVEMENT_TYPE">SPHERICAL</field>
+          <value name="POSITION">
+            <block type="objectList" id="@Nr7Irw,g6%H?;_lG[U)">
+              <field name="FIELDNAME">Camara1</field>
+            </block>
+          </value>
+          <value name="LOOKAT">
+            <block type="objectList" id="Ik8??A5fXn2VKX0pr|$|">
+              <field name="FIELDNAME">Camara_fija1</field>
+            </block>
+          </value>
+          <value name="DURATION">
+            <shadow type="math_number" id="0zvY~H!9!r.tE:3n1[-;">
+              <field name="NUM">1</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+      <next>
+        <block type="whenClicked" id="[8KSzIw}njKX9ZM6qtGQ" inline="false">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+          <field name="X_RAY">FALSE</field>
+          <field name="DOUBLE_CLICK">FALSE</field>
+          <field name="LEFT_BUTTON">TRUE</field>
+          <field name="MIDDLE_BUTTON">TRUE</field>
+          <field name="RIGHT_BUTTON">TRUE</field>
+          <value name="VALUE">
+            <shadow type="objectList" id="Arp(v#S_:%]d`9(3jRE:">
+              <field name="FIELDNAME">Expresiones</field>
+            </shadow>
+          </value>
+          <statement name="DO">
+            <block type="zoomCameraToObject" id="xovIOTmzvf$EFZ6[)E{p">
+              <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+              <value name="OBJECT">
+                <shadow type="objectList" id="VShCSe(zSb=m{GqMuIkL">
+                  <field name="FIELDNAME">Nombre</field>
+                </shadow>
+              </value>
+              <value name="DURATION">
+                <shadow type="math_number" id="_Y;Qe6(}y]gMlFjl$4`S">
+                  <field name="NUM">1</field>
+                </shadow>
+              </value>
+            </block>
+          </statement>
+          <next>
+            <block type="whenClicked" id=";1wzJ{OE+{NL6pyBw-tk" inline="false">
+              <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+              <field name="X_RAY">FALSE</field>
+              <field name="DOUBLE_CLICK">FALSE</field>
+              <field name="LEFT_BUTTON">TRUE</field>
+              <field name="MIDDLE_BUTTON">TRUE</field>
+              <field name="RIGHT_BUTTON">TRUE</field>
+              <value name="VALUE">
+                <shadow type="objectList" id="PWVxV)6AZ9HhU0#P8!j{">
+                  <field name="FIELDNAME">Nombre</field>
+                </shadow>
+              </value>
+              <statement name="DO">
+                <block type="tweenCameraExt" id="D1~n2o8zv!$z(O5U}qR;">
+                  <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                  <field name="MOVEMENT_TYPE">SPHERICAL</field>
+                  <value name="POSITION">
+                    <block type="objectList" id="lsH+s1xOA0l3Y_{U3g*h">
+                      <field name="FIELDNAME">Camara_fija2</field>
+                    </block>
+                  </value>
+                  <value name="LOOKAT">
+                    <block type="objectList" id="RusWX,@T?GR(TFO;2QAe">
+                      <field name="FIELDNAME">Camara 2</field>
+                    </block>
+                  </value>
+                  <value name="DURATION">
+                    <shadow type="math_number" id=".r1kpqDxw6!BI]{2nSR|">
+                      <field name="NUM">1</field>
+                    </shadow>
+                  </value>
+                </block>
+              </statement>
+              <next>
+                <block type="whenClicked" id="__aUpjOWC|3F^,(dpN*{" inline="false">
+                  <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                  <field name="X_RAY">FALSE</field>
+                  <field name="DOUBLE_CLICK">FALSE</field>
+                  <field name="LEFT_BUTTON">TRUE</field>
+                  <field name="MIDDLE_BUTTON">TRUE</field>
+                  <field name="RIGHT_BUTTON">TRUE</field>
+                  <value name="VALUE">
+                    <shadow type="objectList" id="zbyXm}R;7kn52Px*fbsJ">
+                      <field name="FIELDNAME">Casa</field>
+                    </shadow>
+                  </value>
+                  <statement name="DO">
+                    <block type="zoomCameraToObject" id=")p?ji/#A4ZH^N,U{)0_Q">
+                      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                      <value name="OBJECT">
+                        <shadow type="objectList" id="%.%2h8|P6`XjgwNT@csw">
+                          <field name="FIELDNAME">Trofeo</field>
+                        </shadow>
+                      </value>
+                      <value name="DURATION">
+                        <shadow type="math_number" id="vAwbQ6StK~~VSI+8d*Rn">
+                          <field name="NUM">1</field>
+                        </shadow>
+                      </value>
+                    </block>
+                  </statement>
+                  <next>
+                    <block type="whenClicked" id="?fBG6A:N-~1nX/N9{HuQ" inline="false">
+                      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                      <field name="X_RAY">FALSE</field>
+                      <field name="DOUBLE_CLICK">FALSE</field>
+                      <field name="LEFT_BUTTON">TRUE</field>
+                      <field name="MIDDLE_BUTTON">TRUE</field>
+                      <field name="RIGHT_BUTTON">TRUE</field>
+                      <value name="VALUE">
+                        <shadow type="objectList" id="f#:%ySi12rnDr!$lN`u5">
+                          <field name="FIELDNAME">Trofeo</field>
+                        </shadow>
+                      </value>
+                      <statement name="DO">
+                        <block type="zoomCameraToObject" id="98zZ$2W3x3D*p($.:ej?">
+                          <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                          <value name="OBJECT">
+                            <shadow type="objectList" id="fgDZ_laUrq_fTRcRPW#K">
+                              <field name="FIELDNAME">Homero</field>
+                            </shadow>
+                          </value>
+                          <value name="DURATION">
+                            <shadow type="math_number" id=".iOrqoD)/r7yl~Y0(7R-">
+                              <field name="NUM">1</field>
+                            </shadow>
+                          </value>
+                        </block>
+                      </statement>
+                      <next>
+                        <block type="whenClicked" id="|NV6pJbGQqn^rNOeSoxu" inline="false">
+                          <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                          <field name="X_RAY">FALSE</field>
+                          <field name="DOUBLE_CLICK">FALSE</field>
+                          <field name="LEFT_BUTTON">TRUE</field>
+                          <field name="MIDDLE_BUTTON">TRUE</field>
+                          <field name="RIGHT_BUTTON">TRUE</field>
+                          <value name="VALUE">
+                            <shadow type="objectList" id="9yLdA2xd`iY8%4I(1b}t">
+                              <field name="FIELDNAME">Homero</field>
+                            </shadow>
+                          </value>
+                          <statement name="DO">
+                            <block type="zoomCameraToObject" id="_1w_xhgELrsmW6g05qu!">
+                              <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                              <value name="OBJECT">
+                                <shadow type="objectList" id="M#Rq.fX/YF8yGTBcdzex">
+                                  <field name="FIELDNAME">Edificio</field>
+                                </shadow>
+                              </value>
+                              <value name="DURATION">
+                                <shadow type="math_number" id="(Tz0ChTbKGpkV:oAKg2%">
+                                  <field name="NUM">1</field>
+                                </shadow>
+                              </value>
+                            </block>
+                          </statement>
+                          <next>
+                            <block type="whenClicked" id="f{EWv7Yp1+9LlFuep:bu" inline="false">
+                              <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                              <field name="X_RAY">FALSE</field>
+                              <field name="DOUBLE_CLICK">FALSE</field>
+                              <field name="LEFT_BUTTON">TRUE</field>
+                              <field name="MIDDLE_BUTTON">TRUE</field>
+                              <field name="RIGHT_BUTTON">TRUE</field>
+                              <value name="VALUE">
+                                <shadow type="objectList" id="OlNe;2@#vYmR~E_lor?m">
+                                  <field name="FIELDNAME">Edificio</field>
+                                </shadow>
+                              </value>
+                              <statement name="DO">
+                                <block type="tweenCameraExt" id="Bd-x}mAk7/K!9saVJQN{">
+                                  <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                                  <field name="MOVEMENT_TYPE">SPHERICAL</field>
+                                  <value name="POSITION">
+                                    <block type="objectList" id="#-V!+dQi_T-[]W};.e-/">
+                                      <field name="FIELDNAME">Camara_fija3</field>
+                                    </block>
+                                  </value>
+                                  <value name="LOOKAT">
+                                    <block type="objectList" id="e]`7HOh$vgapzto?3u8^">
+                                      <field name="FIELDNAME">Camara3</field>
+                                    </block>
+                                  </value>
+                                  <value name="DURATION">
+                                    <shadow type="math_number" id="IcjN_!vN-0K5NjpWk9I|">
+                                      <field name="NUM">1</field>
+                                    </shadow>
+                                  </value>
+                                </block>
+                              </statement>
+                              <next>
+                                <block type="whenClicked" id="/oYwW$Ky$?E|Xl|$_#P^" inline="false">
+                                  <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                                  <field name="X_RAY">FALSE</field>
+                                  <field name="DOUBLE_CLICK">FALSE</field>
+                                  <field name="LEFT_BUTTON">TRUE</field>
+                                  <field name="MIDDLE_BUTTON">TRUE</field>
+                                  <field name="RIGHT_BUTTON">TRUE</field>
+                                  <value name="VALUE">
+                                    <shadow type="objectList" id="l5x$,mGl@9*e~XfA520y">
+                                      <field name="FIELDNAME">Casa_Alegre</field>
+                                    </shadow>
+                                  </value>
+                                  <statement name="DO">
+                                    <block type="zoomCameraToObject" id="k8:s1r#tkU}Ov-S})T-W">
+                                      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                                      <value name="OBJECT">
+                                        <shadow type="objectList" id="9~^SD1j6ErBlexxTXBfn">
+                                          <field name="FIELDNAME">Julinho</field>
+                                        </shadow>
+                                      </value>
+                                      <value name="DURATION">
+                                        <shadow type="math_number" id="%82F=qQP04O^cGRJoXIF">
+                                          <field name="NUM">1</field>
+                                        </shadow>
+                                      </value>
+                                    </block>
+                                  </statement>
+                                  <next>
+                                    <block type="whenClicked" id="}a8_eM%k;m6tn0E3XZ1?" inline="false">
+                                      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+                                      <field name="X_RAY">FALSE</field>
+                                      <field name="DOUBLE_CLICK">FALSE</field>
+                                      <field name="LEFT_BUTTON">TRUE</field>
+                                      <field name="MIDDLE_BUTTON">TRUE</field>
+                                      <field name="RIGHT_BUTTON">TRUE</field>
+                                      <value name="VALUE">
+                                        <shadow type="objectList" id="SY}wcUgP+tAi.IZC$rXK">
+                                          <field name="FIELDNAME">Julinho</field>
+                                        </shadow>
+                                      </value>
+                                      <statement name="DO">
+                                        <block type="tweenCameraExt" id="ss*lXBfb=H/}-uXf_o:~">
+                                          <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+                                          <field name="MOVEMENT_TYPE">SPHERICAL</field>
+                                          <value name="POSITION">
+                                            <block type="objectList" id="fGRog@1g2!Lh^]OU*+$t">
+                                              <field name="FIELDNAME">Camara_fija4</field>
+                                            </block>
+                                          </value>
+                                          <value name="LOOKAT">
+                                            <block type="objectList" id="Ls{E#gO8nKnDoG9wj.0v">
+                                              <field name="FIELDNAME">Camara4</field>
+                                            </block>
+                                          </value>
+                                          <value name="DURATION">
+                                            <shadow type="math_number" id="S)*_FDSJs#,I)/QVh3C0">
+                                              <field name="NUM">1</field>
+                                            </shadow>
+                                          </value>
+                                        </block>
+                                      </statement>
+                                    </block>
+                                  </next>
+                                </block>
+                              </next>
+                            </block>
+                          </next>
+                        </block>
+                      </next>
+                    </block>
+                  </next>
+                </block>
+              </next>
+            </block>
+          </next>
+        </block>
+      </next>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="zoomCameraToObject" id="AnW62AI-$*{=1_72f/Hc" disabled="true" x="830" y="570">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+      <value name="OBJECT">
+        <shadow type="objectList" id=",QtLh^EO)Ug:ACT9csfH">
+          <field name="FIELDNAME">Expresiones</field>
+        </shadow>
+      </value>
+      <value name="DURATION">
+        <shadow type="math_number" id="Baf*])^mJrJ8E}#[#vdb">
+          <field name="NUM">1</field>
+        </shadow>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="zoomCameraToObject" id="fiRwlLmn9mmr:#I,pz0w" disabled="true" x="850" y="630">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+      <value name="OBJECT">
+        <shadow type="objectList" id="D-`?zF6J_D4P=v,he79N">
+          <field name="FIELDNAME">Casa</field>
+        </shadow>
+      </value>
+      <value name="DURATION">
+        <shadow type="math_number" id="NF4)UjU;b;;X%:XYgYId">
+          <field name="NUM">1</field>
+        </shadow>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="zoomCameraToObject" id="qr]nw6aOCmvd.dKmh,`j" disabled="true" x="910" y="750">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+      <value name="OBJECT">
+        <shadow type="objectList" id="G17.:B:PR{/9zvU!+z0/">
+          <field name="FIELDNAME">Casa_Alegre</field>
+        </shadow>
+      </value>
+      <value name="DURATION">
+        <shadow type="math_number" id="OXaHqTI5WE=*WFX?ZlcR">
+          <field name="NUM">1</field>
+        </shadow>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="zoomCameraToObject" id="LMH^HuOf/fwQw!a{KXv9" disabled="true" x="870" y="810">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" whenfinishedslot="false"></mutation>
+      <value name="OBJECT">
+        <shadow type="objectList" id="x`Pt@.f?{L/ug|*pVoGH">
+          <field name="FIELDNAME">Suzanne</field>
+        </shadow>
+      </value>
+      <value name="DURATION">
+        <shadow type="math_number" id="7dcAiXiR5?;r1hBrMnd3">
+          <field name="NUM">1</field>
+        </shadow>
+      </value>
+    </block>
+  </tab>
+  <editorsettings viewport-x="1134" viewport-y="37" viewport-w="768" viewport-h="472.5" viewport-hidden="false" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>
